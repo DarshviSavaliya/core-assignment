@@ -134,11 +134,13 @@
     top: 0;
     height: 100vh;
     z-index: 2000;
+    margin: 0; /* remove desktop margins that cause overflow */
+    border-radius: 0 20px 20px 0; /* keep slight rounding on right */
   }
 
   /* hidden sidebar */
   .sidebar.closed {
-    transform: translateX(-110%);
+    transform: translateX(-100%); /* exact width to avoid extra overflow */
   }
 
   /* visible */
