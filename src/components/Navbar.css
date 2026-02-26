@@ -6,6 +6,7 @@
   padding: 10px 20px;
   border-radius: 16px; /* Match the rounded container from your image */
   box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  font-style: Brother 1816;
 }
 
 .page-title {
