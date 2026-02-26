@@ -26,7 +26,14 @@ const Sidebar = () => {
   ];
 
   return (
- <div className={`sidebar ${isOpen ? "open" : "closed"}`}>
+    <>
+      {!isOpen && (
+        <div className="mobile-open" onClick={() => setIsOpen(true)}>
+          <img src={arrowRightIcon} alt="open sidebar" />
+        </div>
+      )}
+
+      <div className={`sidebar ${isOpen ? "open" : "closed"}`}>
       <div className="sidebar-top">
         <div className="logo-section">
           <img src={logoImg} alt="logo" className="logo" />
@@ -65,6 +72,7 @@ const Sidebar = () => {
         <span>Settings</span>
       </div>
     </div>
+    </>
   );
 };
 

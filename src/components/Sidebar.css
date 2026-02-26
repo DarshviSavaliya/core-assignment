@@ -145,4 +145,26 @@
   .sidebar.open {
     transform: translateX(0);
   }
+
+  /* button to reopen when sidebar is closed */
+  .mobile-open {
+    position: fixed;
+    left: 12px;
+    top: 18px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #8c6a45;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 3001;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+  }
+
+  .mobile-open img {
+    width: 18px;
+    filter: invert(1);
+  }
 }
