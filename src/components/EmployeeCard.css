@@ -1,0 +1,110 @@
+.employee-grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 18px;
+  padding: 20px 0;
+  background-color: white;
+}
+
+.employee-card {
+  width: 170px;
+  background: white;
+  border: 1px solid #f0f0f0;
+  border-radius: 24px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s ease;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+  margin-left: 12px;
+}
+
+.employee-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.avatar-wrapper {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.employee-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  /* background-color: #f5f5f5; */
+}
+
+.category-badge {
+  position: absolute;
+  bottom: 5px;
+  right: -3px;
+  /* background: white; */
+  border-radius: 50%;
+  padding: 4px;
+  /* box-shadow: 0 2px 5px rgba(0,0,0,0.1); */
+  display: flex;
+  align-items: center;
+}
+
+.category-badge img {
+  width: 32px;
+  height: 32px;
+}
+
+.employee-info {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.employee-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 4px 0;
+}
+
+.employee-role {
+  font-size: 14px;
+  color: #947550;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Status Dots Styling */
+.status-dots {
+  display: flex;
+  gap: 4px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.yellow { background-color: #FFC83E; }
+.green  { background-color: #70D32E; }
+.blue   { background-color: #6194EC; }
+.orange { background-color: #FB8C3D; }
+
+@media (max-width: 1200px) {
+  .employee-grid-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .employee-grid-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .employee-grid-container {
+    grid-template-columns: 1fr;
+  }
+}

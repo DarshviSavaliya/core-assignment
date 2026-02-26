@@ -1,0 +1,102 @@
+.pagination-container {
+    position: fixed; 
+  bottom: 0;
+  right: 0;
+  width: calc(100% - 330px); 
+  display: flex;
+  /* justify-content: space-between; */
+  align-items: center;
+  padding: 15px 5px;
+  /* border-top: 1px solid #f0f0f0; Halka divider */
+  border-radius: 10px;
+  background-color: white;
+  margin-top: 10px;
+  z-index: 1000;
+}
+
+.pagination-left, .pagination-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rows-text, .page-info {
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+  margin-left: 10px ;
+}
+
+.rows-dropdown {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  background-color: #fff;
+}
+
+.arrow-down {
+  font-size: 10px;
+  color: #888;
+}
+
+.nav-arrows {
+  display: flex;
+  gap: 15px;
+  margin-left: 10px;
+}
+
+@media (max-width: 768px) {
+
+  .pagination-container {
+    width: 100%;
+    left: 0;
+    right: 0;
+    border-radius: 0;
+    padding: 12px 10px;
+
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .pagination-left,
+  .pagination-right {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .rows-text,
+  .page-info {
+    font-size: 12px;
+    text-align: center;
+    margin-left: 0;
+  }
+
+  .nav-arrows {
+    margin-left: 0;
+    gap: 20px;
+  }
+}
+
+/* .nav-btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: #333;
+  cursor: pointer;
+  padding: 0 5px;
+}
+
+.nav-btn.disabled {
+  color: #ccc;
+  cursor: default;
+}
+
+.nav-btn:hover:not(.disabled) {
+  color: #4c84ff; /* Humara theme blue color */

@@ -1,0 +1,20 @@
+/* Poore screen ka layout */
+.app-container {
+  display: flex; /* Sidebar aur Main Content ko horizontal karne ke liye */
+  min-height: 100vh;
+  width: 100%;
+  background-color: #f5f7f9; /* Image jaisa light background */
+}
+
+/* Right side wala area */
+.main-content {
+  flex-grow: 1; /* Ye bachi hui saari jagah le lega */
+  display: flex;
+  flex-direction: column; /* Navbar upar aur content niche */
+  padding: 20px;
+  overflow-y: auto; /* Agar content lamba ho toh scroll ho sake */
+}
+
+.content-area {
+  margin-top: 20px;
+}

@@ -1,0 +1,148 @@
+/* ---------- SIDEBAR ---------- */
+.sidebar {
+  width: 260px;
+  height: calc100vh; /* FIXED */
+  background: linear-gradient(180deg, #3c3430, #2f2a27);
+  border-radius: 24px;
+  color: #d1d1d1;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  padding: 26px 18px;
+  margin: 18px 0 18px 14px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+}
+
+/* ---------- TOP SECTION ---------- */
+.sidebar-top {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- LOGO ---------- */
+.logo-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.logo {
+  width: 110px;
+}
+
+.toggle-arrow {
+  width: 18px;
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+/* ---------- MENU ---------- */
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  height: 48px;
+  padding: 0 16px;
+  margin-bottom: 10px;
+
+  border-radius: 14px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  transition: all 0.25s ease;
+}
+
+/* left content */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.menu-icon {
+  width: 18px;
+  height: 18px;
+  opacity: 0.85;
+}
+
+/* hover */
+.sidebar li:hover {
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+}
+
+/* ---------- ACTIVE ITEM ---------- */
+.sidebar li.active {
+  background: #ffffffff;
+  color: #8c6a45;
+  font-weight: 500;
+  position: relative;
+}
+
+/* left white indicator */
+.sidebar li.active::before {
+  content: "";
+  position: absolute;
+  left: -18px;
+  top: 8px;
+  height: 70%;
+  width: 6px;
+  background: white;
+  border-radius: 0 8px 8px 0;
+}
+
+/* right arrow */
+.item-arrow {
+  width: 14px;
+  opacity: 0.7;
+}
+
+/* ---------- SETTINGS ---------- */
+.settings {
+  height: 52px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.25);
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 16px;
+
+  transition: 0.25s;
+}
+
+.settings:hover {
+  background: rgba(255,255,255,0.06);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  .sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    height: 100vh;
+    z-index: 2000;
+  }
+
+  /* hidden sidebar */
+  .sidebar.closed {
+    transform: translateX(-110%);
+  }
+
+  /* visible */
+  .sidebar.open {
+    transform: translateX(0);
+  }
+}
